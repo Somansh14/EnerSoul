@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Organic golden-sage branching pathways radiating from a central lotus symbolizing neuroplasticity and conscious healing">
+  <defs>
+    <linearGradient id="forestMist" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#223A24" />
+      <stop offset="48%" stop-color="#355436" />
+      <stop offset="100%" stop-color="#6F8C6B" />
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.72" />
+      <stop offset="22%" stop-color="#E6D2A2" stop-opacity="0.42" />
+      <stop offset="55%" stop-color="#8FAF8B" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#223A24" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="goldNode" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFDF8" />
+      <stop offset="55%" stop-color="#D7BE84" />
+      <stop offset="100%" stop-color="#C4A96C" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="branchGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EBD9AC" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#8FAF8B" stop-opacity="0.42" />
+    </linearGradient>
+    <filter id="glowSoft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" />
+    </filter>
+  </defs>
+
+  <!-- Deep serene forest background -->
+  <rect width="1600" height="900" fill="url(#forestMist)" />
+  <rect width="1600" height="900" fill="url(#coreGlow)" />
+
+  <!-- Subtle architectural concentric rings (mindful awareness) -->
+  <g fill="none" stroke="#E8D8B0" stroke-linecap="round">
+    <circle cx="800" cy="450" r="118" stroke-width="1" opacity="0.46" />
+    <circle cx="800" cy="450" r="210" stroke-width="0.9" stroke-dasharray="5 10" opacity="0.34" />
+    <circle cx="800" cy="450" r="320" stroke-width="0.8" opacity="0.24" />
+    <circle cx="800" cy="450" r="445" stroke-width="0.7" stroke-dasharray="10 18" opacity="0.18" />
+  </g>
+
+  <!-- Organic golden-sage neural / botanical branching pathways -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Left pathways -->
+    <path d="M740,450 C640,435 550,360 440,330 C350,305 260,335 160,295" stroke="url(#branchGold)" stroke-width="2.2" opacity="0.78" />
+    <path d="M550,360 C510,275 430,220 330,175 C265,145 215,155 145,118" stroke="#C4A96C" stroke-width="1.5" opacity="0.56" />
+    <path d="M440,330 C390,415 310,455 210,458 C140,460 85,435 30,455" stroke="#9EB89A" stroke-width="1.6" opacity="0.58" />
+    <path d="M742,468 C630,495 540,575 430,612 C335,644 230,628 120,690" stroke="url(#branchGold)" stroke-width="2" opacity="0.72" />
+    <path d="M540,575 C490,665 420,735 320,785" stroke="#C4A96C" stroke-width="1.4" opacity="0.48" />
+    <path d="M620,410 C585,315 620,210 560,115" stroke="#8FAF8B" stroke-width="1.4" opacity="0.46" />
+    <path d="M660,515 C645,620 595,705 625,810" stroke="#9EB89A" stroke-width="1.3" opacity="0.44" />
+
+    <!-- Right pathways -->
+    <path d="M860,450 C960,435 1050,360 1160,330 C1250,305 1340,335 1440,295" stroke="url(#branchGold)" stroke-width="2.2" opacity="0.78" />
+    <path d="M1050,360 C1090,275 1170,220 1270,175 C1335,145 1385,155 1455,118" stroke="#C4A96C" stroke-width="1.5" opacity="0.56" />
+    <path d="M1160,330 C1210,415 1290,455 1390,458 C1460,460 1515,435 1570,455" stroke="#9EB89A" stroke-width="1.6" opacity="0.58" />
+    <path d="M858,468 C970,495 1060,575 1170,612 C1265,644 1370,628 1480,690" stroke="url(#branchGold)" stroke-width="2" opacity="0.72" />
+    <path d="M1060,575 C1110,665 1180,735 1280,785" stroke="#C4A96C" stroke-width="1.4" opacity="0.48" />
+    <path d="M980,410 C1015,315 980,210 1040,115" stroke="#8FAF8B" stroke-width="1.4" opacity="0.46" />
+    <path d="M940,515 C955,620 1005,705 975,810" stroke="#9EB89A" stroke-width="1.3" opacity="0.44" />
+
+    <!-- Fine secondary synaptic/botanical twigs -->
+    <path d="M800,342 C800,255 770,175 795,88" stroke="#E8D8B0" stroke-width="1.3" opacity="0.48" />
+    <path d="M800,558 C800,645 830,725 805,815" stroke="#E8D8B0" stroke-width="1.3" opacity="0.48" />
+    <path d="M440,330 C425,275 395,250 385,220" stroke="#E8D8B0" stroke-width="1" opacity="0.42" />
+    <path d="M1160,330 C1175,275 1205,250 1215,220" stroke="#E8D8B0" stroke-width="1" opacity="0.42" />
+  </g>
+
+  <!-- Subtle botanical leaf buds along pathways -->
+  <g fill="#A8C1A4" opacity="0.62">
+    <path d="M440,330 C420,305 402,306 396,322 C414,334 428,334 440,330 Z" />
+    <path d="M1160,330 C1180,305 1198,306 1204,322 C1186,334 1172,334 1160,330 Z" />
+    <path d="M430,612 C406,600 388,608 386,626 C406,632 420,626 430,612 Z" />
+    <path d="M1170,612 C1194,600 1212,608 1214,626 C1194,632 1180,626 1170,612 Z" />
+    <path d="M550,360 C556,334 544,316 528,318 C524,338 534,352 550,360 Z" />
+    <path d="M1050,360 C1044,334 1056,316 1072,318 C1076,338 1066,352 1050,360 Z" />
+  </g>
+
+  <!-- Luminous synaptic nodes -->
+  <g>
+    <circle cx="550" cy="360" r="14" fill="url(#goldNode)" opacity="0.82" />
+    <circle cx="440" cy="330" r="12" fill="url(#goldNode)" opacity="0.78" />
+    <circle cx="330" cy="175" r="10" fill="url(#goldNode)" opacity="0.65" />
+    <circle cx="210" cy="458" r="9" fill="url(#goldNode)" opacity="0.62" />
+    <circle cx="540" cy="575" r="13" fill="url(#goldNode)" opacity="0.76" />
+    <circle cx="430" cy="612" r="11" fill="url(#goldNode)" opacity="0.7" />
+    <circle cx="320" cy="785" r="8" fill="url(#goldNode)" opacity="0.56" />
+    <circle cx="560" cy="115" r="8" fill="url(#goldNode)" opacity="0.58" />
+
+    <circle cx="1050" cy="360" r="14" fill="url(#goldNode)" opacity="0.82" />
+    <circle cx="1160" cy="330" r="12" fill="url(#goldNode)" opacity="0.78" />
+    <circle cx="1270" cy="175" r="10" fill="url(#goldNode)" opacity="0.65" />
+    <circle cx="1390" cy="458" r="9" fill="url(#goldNode)" opacity="0.62" />
+    <circle cx="1060" cy="575" r="13" fill="url(#goldNode)" opacity="0.76" />
+    <circle cx="1170" cy="612" r="11" fill="url(#goldNode)" opacity="0.7" />
+    <circle cx="1280" cy="785" r="8" fill="url(#goldNode)" opacity="0.56" />
+    <circle cx="1040" cy="115" r="8" fill="url(#goldNode)" opacity="0.58" />
+
+    <circle cx="795" cy="88" r="7" fill="url(#goldNode)" opacity="0.56" />
+    <circle cx="805" cy="815" r="7" fill="url(#goldNode)" opacity="0.56" />
+  </g>
+
+  <!-- Central serene lotus / mandala silhouette -->
+  <g transform="translate(800,450)">
+    <circle cx="0" cy="0" r="76" fill="#EBD9AC" opacity="0.22" filter="url(#glowSoft)" />
+    <!-- Outer soft petals -->
+    <g fill="#E8D8B0" fill-opacity="0.22" stroke="#EBD9AC" stroke-width="1.3" opacity="0.85">
+      <path d="M0,-96 C26,-56 26,-16 0,0 C-26,-16 -26,-56 0,-96 Z" />
+      <path d="M0,-96 C26,-56 26,-16 0,0 C-26,-16 -26,-56 0,-96 Z" transform="rotate(45)" />
+      <path d="M0,-96 C26,-56 26,-16 0,0 C-26,-16 -26,-56 0,-96 Z" transform="rotate(90)" />
+      <path d="M0,-96 C26,-56 26,-16 0,0 C-26,-16 -26,-56 0,-96 Z" transform="rotate(135)" />
+      <path d="M0,-96 C26,-56 26,-16 0,0 C-26,-16 -26,-56 0,-96 Z" transform="rotate(180)" />
+      <path d="M0,-96 C26,-56 26,-16 0,0 C-26,-16 -26,-56 0,-96 Z" transform="rotate(225)" />
+      <path d="M0,-96 C26,-56 26,-16 0,0 C-26,-16 -26,-56 0,-96 Z" transform="rotate(270)" />
+      <path d="M0,-96 C26,-56 26,-16 0,0 C-26,-16 -26,-56 0,-96 Z" transform="rotate(315)" />
+    </g>
+    <!-- Inner luminous diamond star (EnerSoul emblem motif) -->
+    <path d="M0,-44 L11,-11 L44,0 L11,11 L0,44 L-11,11 L-44,0 L-11,-11 Z" fill="#FFFDF8" fill-opacity="0.82" stroke="#C4A96C" stroke-width="1.2" />
+    <circle cx="0" cy="0" r="6" fill="#C4A96C" />
+  </g>
+</svg>

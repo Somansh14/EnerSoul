@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="Floating sage leaves over calm concentric water rings symbolizing detachment and emotional grounding">
+  <defs>
+    <linearGradient id="creamBase" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDFAF6" />
+      <stop offset="48%" stop-color="#F1EAD8" />
+      <stop offset="100%" stop-color="#DAE3D5" />
+    </linearGradient>
+    <radialGradient id="goldSun" cx="72%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.95" />
+      <stop offset="30%" stop-color="#EFE0BC" stop-opacity="0.52" />
+      <stop offset="70%" stop-color="#C4A96C" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#C4A96C" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="sagePool" cx="50%" cy="68%" r="52%">
+      <stop offset="0%" stop-color="#8FAF8B" stop-opacity="0.34" />
+      <stop offset="55%" stop-color="#5B7A58" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#2D4A2D" stop-opacity="0.06" />
+    </radialGradient>
+    <linearGradient id="stoneLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E7E1D4" />
+      <stop offset="100%" stop-color="#B9C1B3" />
+    </linearGradient>
+    <linearGradient id="stoneDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8FAF8B" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#2D4A2D" stop-opacity="0.86" />
+    </linearGradient>
+    <linearGradient id="sageLeaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B6C9B2" />
+      <stop offset="55%" stop-color="#8FAF8B" />
+      <stop offset="100%" stop-color="#3E613E" />
+    </linearGradient>
+    <linearGradient id="goldLeaf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8D8B0" />
+      <stop offset="100%" stop-color="#C4A96C" />
+    </linearGradient>
+    <filter id="softShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="14" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1600" height="900" fill="url(#creamBase)" />
+  <rect width="1600" height="900" fill="url(#goldSun)" />
+  <ellipse cx="800" cy="645" rx="880" ry="340" fill="url(#sagePool)" />
+
+  <!-- Balanced sacred golden arcs symbolizing inner equilibrium -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M220,540 A600,600 0 0 1 1380,540" stroke="#C4A96C" stroke-width="1.2" opacity="0.42" />
+    <path d="M350,565 A460,460 0 0 1 1250,565" stroke="#8FAF8B" stroke-width="1.1" stroke-dasharray="6 12" opacity="0.48" />
+    <path d="M510,590 A300,300 0 0 1 1090,590" stroke="#C4A96C" stroke-width="1" opacity="0.36" />
+  </g>
+
+  <!-- Calm concentric water ripples -->
+  <g fill="none" stroke-linecap="round">
+    <ellipse cx="780" cy="665" rx="190" ry="34" stroke="#FFFDF8" stroke-width="1.6" opacity="0.72" />
+    <ellipse cx="780" cy="668" rx="315" ry="56" stroke="#C4A96C" stroke-width="1.2" opacity="0.46" />
+    <ellipse cx="780" cy="672" rx="460" ry="82" stroke="#8FAF8B" stroke-width="1.1" opacity="0.42" />
+    <ellipse cx="780" cy="678" rx="625" ry="110" stroke="#2D4A2D" stroke-width="0.9" stroke-dasharray="22 20" opacity="0.22" />
+    <ellipse cx="780" cy="686" rx="790" ry="138" stroke="#C4A96C" stroke-width="0.8" opacity="0.24" />
+  </g>
+
+  <!-- Minimalist stacked river stones (grounded center) -->
+  <g transform="translate(780,660)">
+    <!-- Soft water shadow -->
+    <ellipse cx="0" cy="14" rx="145" ry="20" fill="#2D4A2D" opacity="0.16" filter="url(#softShadow)" />
+    <!-- Bottom broad stone -->
+    <path d="M-128,-10 C-128,-54 -64,-70 0,-70 C64,-70 128,-54 128,-10 C128,18 68,26 0,26 C-68,26 -128,18 -128,-10 Z" fill="url(#stoneDark)" />
+    <path d="M-86,-42 C-42,-60 28,-62 84,-44" fill="none" stroke="#FFFDF8" stroke-width="1.8" stroke-linecap="round" opacity="0.25" />
+    <!-- Middle warm cream stone -->
+    <path d="M-80,-74 C-80,-108 -38,-122 0,-122 C38,-122 80,-108 80,-74 C80,-56 42,-48 0,-48 C-42,-48 -80,-56 -80,-74 Z" fill="url(#stoneLight)" />
+    <path d="M-50,-99 C-22,-111 18,-112 52,-98" fill="none" stroke="#FFFDF8" stroke-width="1.5" stroke-linecap="round" opacity="0.48" />
+    <!-- Top delicate gold-kissed pebble -->
+    <path d="M-38,-126 C-38,-146 -18,-156 0,-156 C18,-156 38,-146 38,-126 C38,-116 18,-110 0,-110 C-18,-110 -38,-116 -38,-126 Z" fill="#D5BE8B" />
+    <ellipse cx="-10" cy="-138" rx="14" ry="5" fill="#FFFDF8" opacity="0.42" />
+  </g>
+
+  <!-- Gentle floating path curve representing letting go upward -->
+  <path d="M780,492 C740,395 860,310 960,255 C1065,198 1190,175 1295,120" fill="none" stroke="#C4A96C" stroke-width="1.2" stroke-dasharray="4 10" opacity="0.5" stroke-linecap="round" />
+
+  <!-- Floating sage and golden leaves drifting softly away -->
+  <g>
+    <!-- Leaf 1: low left resting calmly near water -->
+    <g transform="translate(520,585) rotate(-18)">
+      <path d="M0,0 C28,-22 72,-20 96,4 C70,24 26,22 0,0 Z" fill="url(#sageLeaf)" opacity="0.88" />
+      <path d="M4,1 C32,-2 64,-1 92,4" fill="none" stroke="#F1EAD8" stroke-width="1.1" opacity="0.65" />
+    </g>
+    <!-- Leaf 2: rising gently above stones -->
+    <g transform="translate(830,435) rotate(-36) scale(0.92)">
+      <path d="M0,0 C26,-20 68,-18 92,2 C66,22 24,20 0,0 Z" fill="url(#sageLeaf)" opacity="0.9" />
+      <path d="M4,0 C30,-2 60,-1 88,2" fill="none" stroke="#FDFAF6" stroke-width="1.1" opacity="0.68" />
+    </g>
+    <!-- Leaf 3: mid-high golden leaf -->
+    <g transform="translate(970,310) rotate(-14) scale(0.84)">
+      <path d="M0,0 C28,-22 70,-18 96,4 C70,22 24,22 0,0 Z" fill="url(#goldLeaf)" opacity="0.92" />
+      <path d="M4,1 C32,0 64,1 92,4" fill="none" stroke="#FFFDF8" stroke-width="1.2" opacity="0.7" />
+    </g>
+    <!-- Leaf 4: drifting higher right -->
+    <g transform="translate(1140,215) rotate(-42) scale(0.76)">
+      <path d="M0,0 C24,-18 64,-16 86,4 C62,20 22,18 0,0 Z" fill="url(#sageLeaf)" opacity="0.82" />
+      <path d="M4,1 C28,-1 56,0 82,4" fill="none" stroke="#F1EAD8" stroke-width="1" opacity="0.6" />
+    </g>
+    <!-- Leaf 5: distant light leaf top right -->
+    <g transform="translate(1285,155) rotate(-10) scale(0.6)">
+      <path d="M0,0 C26,-20 66,-18 88,2 C64,20 24,18 0,0 Z" fill="url(#goldLeaf)" opacity="0.78" />
+      <path d="M4,1 C28,0 56,1 84,2" fill="none" stroke="#FFFDF8" stroke-width="1" opacity="0.62" />
+    </g>
+    <!-- Leaf 6: quiet balance leaf left side -->
+    <g transform="translate(365,390) rotate(22) scale(0.78)">
+      <path d="M0,0 C26,-20 68,-18 92,2 C66,22 24,20 0,0 Z" fill="url(#sageLeaf)" opacity="0.62" />
+      <path d="M4,0 C30,-2 60,-1 88,2" fill="none" stroke="#FDFAF6" stroke-width="1" opacity="0.55" />
+    </g>
+    <!-- Leaf 7: floating whisper leaf top left -->
+    <g transform="translate(240,260) rotate(36) scale(0.58)">
+      <path d="M0,0 C24,-18 64,-16 86,4 C62,20 22,18 0,0 Z" fill="url(#goldLeaf)" opacity="0.65" />
+    </g>
+  </g>
+
+  <!-- Subtle sunlit dust motes -->
+  <g fill="#C4A96C">
+    <circle cx="915" cy="368" r="3" opacity="0.55" />
+    <circle cx="1075" cy="255" r="2.6" opacity="0.5" />
+    <circle cx="1220" cy="170" r="2.2" opacity="0.48" />
+    <circle cx="650" cy="360" r="2.5" opacity="0.4" />
+    <circle cx="465" cy="485" r="2.8" opacity="0.45" />
+    <circle cx="1040" cy="520" r="2.2" opacity="0.38" />
+  </g>
+</svg>
